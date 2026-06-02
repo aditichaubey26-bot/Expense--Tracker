@@ -1,0 +1,58 @@
+body {
+  font-family: Arial;
+  background: #f2f2f2;
+  display: flex; /*box in the middle */
+  justify-content: center;/*justify-content = left ↔ right
+👉 align-items = up ↕ down */
+  margin-top: 40px;/* upr sai space diya */
+}
+
+.container {
+  background: white; /*  card ka clr */
+  padding: 20px;
+  width: 320px;/* card ka size control */
+  border-radius: 10px;/*edges ka radius */
+}
+
+h1 {
+  text-align: center;
+}
+
+#balance {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.summary {
+  display: flex;
+  justify-content: space-between;/*  balance or income ke bich space*/
+  margin-bottom: 15px;
+}
+
+#form input {
+  width: 100%;/* breath od desc box */
+  padding: 8px;/* gap bt both box*/
+  margin: 5px 0;/* amt or btn ke bich gap*/
+}
+
+button {
+  width: 100%;
+  padding: 8px;
+  background: green;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+#ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px;
+  margin-top: 5px;
+  background: #eee;
+}
